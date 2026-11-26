@@ -1,0 +1,5 @@
+Employees receive 25 days annual leave per year.
+
+A maximum of 5 days can be carried forward into the next year.
+
+Manager approval is required before leave is booked.
